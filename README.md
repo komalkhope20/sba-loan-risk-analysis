@@ -25,9 +25,9 @@ End-to-end analysis of US Small Business Administration 7(a) loans using **Pytho
 - **Approval years differ:** the 5-year rate fell from 4.9% (FY2010) to 3.1% (FY2013), then rose to 4.7% (FY2018).
 
 ## Dashboard
-![Portfolio overview](images/portfolio_overview.png)
-![Risk analysis](images/risk_analysis.png)
-![Lender performance](images/lender_performance.png)
+![Portfolio overview](portfolio_overview.png)
+![Risk analysis](risk_analysis.png)
+![Lender performance](lender_performance.png)
 
 ## Method
 1. **Cleaning (Python):** 545,751 raw rows, 1,139 exact duplicates removed, 544,612 kept.
@@ -48,10 +48,10 @@ End-to-end analysis of US Small Business Administration 7(a) loans using **Pytho
 ```
 ├── README.md
 ├── PROJECT_REPORT.md
-├── notebooks/data_cleaning.ipynb
-├── sql/01_portfolio.sql
-├── sql/02_risk.sql
-├── sql/03_lenders.sql
+├──data_cleaning.ipynb
+├── portfolio.sql
+├── risk.sql
+├── lenders.sql
 ├── dashboard/            # .pbix or PDF export
 └── images/               # dashboard screenshots
 ```
